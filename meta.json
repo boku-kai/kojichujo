@@ -1,0 +1,88 @@
+{
+ "id": "w184",
+ "repo": "kojichujo",
+ "repository": "https://github.com/boku-kai/kojichujo",
+ "title": "孔侍中帖",
+ "writer": "王羲之",
+ "script": "行書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1140485",
+   "title": "複製本 (1946 年)",
+   "year": 1946,
+   "source": "https://dl.ndl.go.jp/pid/1140485",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140485/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1140485/images/003.jpg",
+     "thumb": "ndl/1140485/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140485/R0000003",
+     "width": 3967,
+     "height": 2740,
+     "rect": [
+      550,
+      225,
+      1345,
+      2285
+     ]
+    },
+    {
+     "file": "ndl/1140485/images/004-1.jpg",
+     "thumb": "ndl/1140485/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140485/R0000004",
+     "width": 3967,
+     "height": 2740,
+     "rect": [
+      2037,
+      275,
+      1556,
+      2269
+     ]
+    },
+    {
+     "file": "ndl/1140485/images/004-2.jpg",
+     "thumb": "ndl/1140485/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140485/R0000004",
+     "width": 3967,
+     "height": 2740,
+     "rect": [
+      345,
+      280,
+      1615,
+      2245
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 49,
+  "books": [
+   {
+    "book": "孔侍中帖 (1946 年の複製)",
+    "year": "1946",
+    "source": "https://dl.ndl.go.jp/pid/1140485",
+    "holder": "国立国会図書館",
+    "count": 49,
+    "scripts": {
+     "草書": 25,
+     "行書": 24
+    }
+   }
+  ]
+ }
+}
